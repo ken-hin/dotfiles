@@ -1,7 +1,7 @@
 # Claude Code Reference
 
 Kenneth's Claude Code setup as of 2026-11-13: Claude Code 2.1.323 (native install in `~/.local/bin`), ECC 2.2.3 (installed as plain files, trimmed to your stack) with its hooks on, vim input mode, auto permission mode, running fullscreen in Ghostty.
-Companion sheets: [ZSH.md](ZSH.md), [NEOVIM.md](NEOVIM.md).
+Companion sheets: [ZSH.md](./ZSH.md), [NEOVIM.md](./NEOVIM.md).
 
 Quick lookups:
 
@@ -282,7 +282,7 @@ Manage connectors at claude.ai → Settings → Connectors; they follow you into
 
 ## Claude Code in Neovim
 
-The LazyVim `ai.claudecode` extra (details in [NEOVIM.md](NEOVIM.md#plugins)):
+The LazyVim `ai.claudecode` extra (details in [NEOVIM.md](./NEOVIM.md#plugins)):
 
 | Keys | What it does |
 | --- | --- |

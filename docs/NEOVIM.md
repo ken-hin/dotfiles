@@ -1,7 +1,7 @@
 # Neovim Reference
 
 Kenneth's Neovim setup (LazyVim 16, Neovim 0.12.6) as of 2026-11-03, after the config cleanup. Re-checked 2026-11-13: no config changes since then.
-Companion sheets: [ZSH.md](ZSH.md), [CLAUDE-CODE.md](CLAUDE-CODE.md).
+Companion sheets: [ZSH.md](./ZSH.md), [CLAUDE-CODE.md](./CLAUDE-CODE.md).
 Leader is `Space`. Localleader is `\`.
 
 Forgot a key? Press `Space` and wait for the which-key menu, or:

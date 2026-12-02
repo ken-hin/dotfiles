@@ -245,3 +245,6 @@ lls_depth() {
 # zoxide, replacing cd (cd, cdi). Keep this last: it hooks into cd and prompt handling,
 # so it wants to load after everything else.
 eval "$(zoxide init zsh --cmd cd)"
+
+# Mole shell completion
+if output="$(mole completion zsh 2>/dev/null)"; then eval "$output"; fi

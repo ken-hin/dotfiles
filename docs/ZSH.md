@@ -1,7 +1,7 @@
 # Zsh Reference
 
 Kenneth's shell as of 2026-11-13 (checked against `~/.zshrc`): Oh My Zsh with 10 plugins, plus fzf, zoxide, eza and the modern-dark-pro-capsule prompt, running in Ghostty.
-Companion sheets: [NEOVIM.md](NEOVIM.md), [CLAUDE-CODE.md](CLAUDE-CODE.md).
+Companion sheets: [NEOVIM.md](./NEOVIM.md), [CLAUDE-CODE.md](./CLAUDE-CODE.md).
 Each plugin has its own section covering what it does, every command or key it adds, and every setting you can change.
 
 Quick lookups from the terminal:
