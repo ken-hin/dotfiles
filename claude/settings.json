@@ -652,7 +652,9 @@
     "data@inline": false,
     "engineering@synced": false,
     "engineering@inline": false,
-    "unslop@heydamir": true
+    "unslop@heydamir": true,
+    "ponytail@ponytail": true,
+    "mattpocock-skills@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "heydamir": {

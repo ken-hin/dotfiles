@@ -1,5 +1,5 @@
 # Font: Ghostty bundles JetBrains Mono Nerd Font, so icons just work.
-font-size = 16
+font-size = 13
 
 # Theme — match nvim's tokyonight.
 # List all available themes with: ghostty +list-themes
