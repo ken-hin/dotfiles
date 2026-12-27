@@ -44,10 +44,22 @@ fi
 (cd "$D/vendor/ECC" && npm install --omit=dev --ignore-scripts --no-audit --no-fund)
 "$D/claude/ecc/install-ecc.sh"
 
+step "Claude Code plugins and skills"
+# settings.json enables these plugins but doesn't install them; both commands no-op when already there.
+if command -v claude >/dev/null 2>&1; then
+  claude plugin marketplace add heydamir/unslop || warn "marketplace add failed: heydamir/unslop"
+  claude plugin marketplace add DietrichGebert/ponytail || warn "marketplace add failed: DietrichGebert/ponytail"
+  for p in unslop@heydamir ponytail@ponytail mattpocock-skills@claude-plugins-official; do
+    claude plugin install "$p" || warn "plugin install failed: $p"
+  done
+else
+  warn "Claude Code not installed yet: install it (below), then re-run this script for plugins"
+fi
+npx -y skills add Nutlope/hallmark -g -a claude-code -s hallmark -y || warn "hallmark skill install failed"
+
 step "Things this script doesn't install"
 command -v claude >/dev/null 2>&1 || warn "Claude Code: curl -fsSL https://claude.ai/install.sh | bash"
 [[ -d /Library/Frameworks/Python.framework/Versions/3.13 ]] || warn "Python 3.13 from python.org (zprofile puts it ahead of Homebrew's)"
-command -v uv  >/dev/null 2>&1 || warn "uv: curl -LsSf https://astral.sh/uv/install.sh | sh"
 command -v bun >/dev/null 2>&1 || warn "bun: curl -fsSL https://bun.sh/install | bash"
 [[ -d /Applications/Docker.app ]] || warn "Docker Desktop (docker, docker-compose, Docker completions)"
 [[ -d "$HOME/Library/Application Support/JetBrains/Toolbox" ]] || warn "JetBrains Toolbox (optional)"
@@ -55,4 +67,5 @@ command -v bun >/dev/null 2>&1 || warn "bun: curl -fsSL https://bun.sh/install |
 step "Log in by hand"
 echo "  gh auth login        # GitHub CLI"
 echo "  claude               # Claude Code, then /login"
+echo "  tmux, then prefix + a  # tpack: install tmux plugins"
 echo "  Open a new Ghostty tab to load the shell config."

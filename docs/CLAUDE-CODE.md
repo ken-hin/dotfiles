@@ -59,7 +59,7 @@ From `~/.claude/settings.json` and `~/.claude.json`:
 | `remoteControlAtStartup` | `true` | Every session can be followed from claude.ai or the phone app |
 | `agentPushNotifEnabled`, `inputNeededNotifEnabled` | `true` | Push notifications when a background agent finishes or a session needs you |
 | `env.GATEGUARD_BASH_ROUTINE_DISABLED` | `1` | Turns off ECC GateGuard's checks on routine shell commands (the edit checks stay on) |
-| `enabledPlugins` | `daloopa`, `data`, `engineering` (synced from claude.ai) all off. ECC is no longer a plugin | See [ECC](#ecc) |
+| `enabledPlugins` | `unslop@heydamir`, `ponytail@ponytail`, `mattpocock-skills@claude-plugins-official` on; `daloopa`, `data`, `engineering` (synced from claude.ai) off. ECC is no longer a plugin | See [Other plugins](#other-plugins) |
 | `hooks` | ECC's hooks, written by its installer | Profile via `ECC_HOOK_PROFILE` (default `standard`) |
 | `skillOverrides` | 60 ECC commands `off`, 25 `name-only` | `off`: unused languages, missing dependencies, niche tooling. `name-only`: commands you type yourself, listed without a description so the skill list fits Claude's budget. See [ECC](#ecc) |
 | `autoUpdates` (`~/.claude.json`) | `false` | Claude Code doesn't update itself. Run `claude update` |
@@ -254,7 +254,12 @@ Hook docs: `~/dotfiles/vendor/ECC/hooks/README.md`.
 | Plugin | State |
 | --- | --- |
 | `daloopa`, `data`, `engineering` | Synced from your claude.ai account, switched off in `enabledPlugins` |
-| `claude-plugins-official` | Marketplace is registered; nothing installed from it. Browse with `/plugin` |
+| `unslop@heydamir` | On. `/unslop:unslop` de-AI-ifies UI |
+| `ponytail@ponytail` | On. Lazy-senior-dev mode, `/ponytail-*` commands |
+| `mattpocock-skills@claude-plugins-official` | On. `grilling`, `tdd`, `diagnosing-bugs`, `code-review` and more |
+| hallmark (skill, not a plugin) | Installed with `npx skills add Nutlope/hallmark` into `~/.agents/skills`, symlinked into `~/.claude/skills` |
+
+`bootstrap.sh` installs all of the above on a new Mac.
 
 ## Skills
 
