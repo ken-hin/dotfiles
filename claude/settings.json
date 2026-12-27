@@ -4,9 +4,9 @@
   },
   "includeCoAuthoredBy": false,
   "permissions": {
-    "defaultMode": "auto"
+    "defaultMode": "default"
   },
-  "model": "claude-opus-4-6",
+  "model": "opus",
   "skillOverrides": {
     "astra-review": "off",
     "auto-update": "off",
@@ -670,9 +670,10 @@
       }
     }
   },
+  "clawdFileProgressEnabled": true,
   "modelSettings": {
     "claude-opus-5-5": {
-      "effortLevel": "medium"
+      "effortLevel": "high"
     },
     "claude-fable-5-2": {
       "effortLevel": "medium"
@@ -681,10 +682,18 @@
       "effortLevel": "xhigh"
     }
   },
+  "pluginConfigs": {
+    "ponytail@ponytail": {
+      "options": {
+        "sendNames": true
+      }
+    }
+  },
   "tui": "fullscreen",
-  "theme": "dark-ansi",
+  "theme": "auto",
   "editorMode": "vim",
   "preferredNotifChannel": "terminal_bell",
+  "autoCompactEnabled": true,
   "switchModelsOnFlag": false,
   "autoScrollEnabled": true,
   "remoteControlAtStartup": true,

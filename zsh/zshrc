@@ -1,5 +1,5 @@
 # If you come from bash you might have to change your $PATH.
-# export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
+export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
@@ -130,23 +130,26 @@ source <(fzf --zsh)
 # ========================= Custom Aliases =========================
 
 # ------- Listing Utilities -------
-#alias lls='ls -A -l -t -y -G -h -T -p -n -F -o -D "%m/%d/%Y %H:%M:%S" '
 alias lls='lls_depth'
 
 # ------ Traversal ------
 alias desk='cd && cd Desktop'
 alias cdbrew='cd && cd ../../opt/homebrew'
-
-# -----  zsh Config -----
-alias shfig='nvim ~/.zshrc'
-alias shload='source ~/.zshrc'
+alias dev='cd && cd dev'
 
 # -----  Dotfiles (all configs live in ~/dotfiles, symlinked into place) -----
 alias dots='cd ~/dotfiles'
 alias dotfig='nvim ~/dotfiles'
 
+# -----  zsh Config -----
+alias shfig='nvim ~/.zshrc'
+alias shload='source ~/.zshrc'
+
 # -----  NVim Config -----
 alias nvfig='nvim ~/.config/nvim'
+
+# -----  TMUX Config -----
+alias tmfig='nvim ~/.tmux.conf'
 
 # ----- Git (the only shortcuts you used from the old Oh My Zsh git plugin) -----
 alias g='git'
@@ -249,3 +252,6 @@ eval "$(zoxide init zsh --cmd cd)"
 # Mole shell completion
 if output="$(mole completion zsh 2>/dev/null)"; then eval "$output"; fi
 
+
+# tmux-spotlight standalone launch
+alias tsp='/Users/kennethinman/.tmux/plugins/tmux-spotlight-ddf5f56a664d/scripts/switcher.sh'
