@@ -10,14 +10,14 @@ vim.keymap.set("n", "<S-Tab>", "<cmd>bprev<cr>", { desc = "Prev buffer" })
 -- when it's already open. (You can also press `q` inside the tree to close.)
 -- If neo-tree is open at one path and you press a different <leader>e* key,
 -- it toggles closed — re-press to open at the new path.
-vim.keymap.set("n", "<leader>ee", function()
-  require("neo-tree.command").execute({ toggle = true, dir = LazyVim.root() })
-end, { desc = "Explorer toggle (project root)" })
-
-vim.keymap.set("n", "<leader>er", function()
-  require("neo-tree.command").execute({ toggle = true, dir = vim.fn.expand("~") })
-end, { desc = "Explorer toggle (home)" })
-
-vim.keymap.set("n", "<leader>ef", function()
-  require("neo-tree.command").execute({ toggle = true, dir = vim.fn.expand("%:p:h") })
-end, { desc = "Explorer toggle (current file dir)" })
+-- vim.keymap.set("n", "<leader>ee", function()
+--   require("neo-tree.command").execute({ toggle = true, dir = LazyVim.root() })
+-- end, { desc = "Explorer toggle (project root)" })
+--
+-- vim.keymap.set("n", "<leader>er", function()
+--   require("neo-tree.command").execute({ toggle = true, dir = vim.fn.expand("~") })
+-- end, { desc = "Explorer toggle (home)" })
+--
+-- vim.keymap.set("n", "<leader>ef", function()
+--   require("neo-tree.command").execute({ toggle = true, dir = vim.fn.expand("%:p:h") })
+-- end, { desc = "Explorer toggle (current file dir)" })
